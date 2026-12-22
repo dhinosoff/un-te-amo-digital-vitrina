@@ -1,0 +1,6 @@
+{
+  "name": "Una Sorpresa Digital",
+  "description": "Cartas, páginas de amor, álbumes interactivos y sorpresas digitales personalizadas listas para compartir. Pedidos por WhatsApp +51 997090960.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
